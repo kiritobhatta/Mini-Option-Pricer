@@ -1,4 +1,4 @@
-# FITE7405 Assignment 3: Mini Option Pricer
+# Mini Option Pricer
 
 ---
 
